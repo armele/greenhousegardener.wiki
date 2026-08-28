@@ -19,7 +19,7 @@ You can build your own field for Greenhouse biome maintenance; it does not need 
 
 All vanilla glass colors count as greenhouse roofing. Glass panes do not count unless the modpack adds them to the greenhouse-roof tag. Domum Ornamentum blocks may count when one of their component materials is a valid greenhouse-roof material.
 
-**Important placement notes**
+#### Important Placement Notes
 The roof is checked against the field boundaries registered by MineColonies (not simply the area that happens to contain farmland). If the field fails validation, confirm its actual boundaries and make sure every column, including the corners, is covered.
 
 Keep fields using different climates at least 8 blocks apart, measured between their crop-area edges. Biome conditioning extends invisibly beyond each field, so nearby fields with different settings can interfere with one another. Adjacent fields are safe if they always use the same temperature and humidity.
